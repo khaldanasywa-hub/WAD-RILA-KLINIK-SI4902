@@ -79,7 +79,7 @@ class RuanganController extends Controller
     {
         return $request->validate([
             'nama_ruangan'  => 'required|max:100',
-            'jenis_poli'    => 'required|in:Poli Gigi,Poli Umum,Poli Anak,Poli Penyakit Dalam',
+            'jenis_poli'    => 'required|in:Poli Gigi,Poli Umum',
             'lokasi_gedung' => 'required|max:100',
             'lantai'        => 'required|max:50',
             'status'        => 'required|in:Aktif,Perawatan,Tidak Aktif',
